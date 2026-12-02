@@ -1,8 +1,6 @@
-# Hi, I'm Mrunmayee Naik 👋
+# Hi, I'm Mrunmayee Naik 👋 |  AI SOLUTIONS ENGINEER
 
 **B.E. CSE (Data Science) · Honors in AI & ML | RAG Pipelines · Multi-Agent AI · Generative AI**
-
-## 🟢 **Open to AI Engineer & GenAI Engineer roles**
 
 I build LLM-powered systems — RAG pipelines, multi-agent workflows, and document intelligence tools. Background in data analytics and business analysis; now focused on production-ready GenAI engineering.
 
@@ -70,6 +68,8 @@ I build LLM-powered systems — RAG pipelines, multi-agent workflows, and docume
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+
 
 ---
 
